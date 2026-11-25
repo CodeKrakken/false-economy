@@ -9,7 +9,7 @@ import {
 } from "recharts";
 import type { Indicator } from "../shared.types.js";
 import { formatIndicator, formatPercent } from "../shared.functions.js";
-import { Economy, IndicatorSnapshot } from "../../shared.types.js";
+import { Economy, IndicatorSnapshot } from "../../../shared.types.js";
 
 type IndicatorCardProps = {
   economy: Economy;

@@ -7,17 +7,17 @@ import {
   formatMoney, 
   formatPercent, 
   formatPopulation 
-} from "../shared.functions.js";
+} from "./shared.functions.js";
 
 import type { 
   ActiveRequest, 
   Policies, 
   PolicyInputs 
-} from "../shared.types.js";
+} from "./shared.types.js";
 
-import CompetingInterests from "./CompetingInterests";
-import EconomicIndicators from "./EconomicIndicators";
-import PolicySettings from "./PolicySettings";
+import CompetingInterests from "./components/CompetingInterests.js";
+import EconomicIndicators from "./components/EconomicIndicators.js";
+import PolicySettings from "./components/PolicySettings.js";
 import "./styles.css";
 import { AchievementId, Economy, EventChoice, IndicatorSnapshot } from "../../shared.types.js";
 

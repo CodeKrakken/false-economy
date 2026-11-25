@@ -1,6 +1,6 @@
 import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
-import EconomicIndicators from "../../frontend/src/EconomicIndicators";
+import EconomicIndicators from "../../frontend/src/components/EconomicIndicators";
 import { createInitialEconomy } from "../../shared.functions.js";
 
 describe("EconomicIndicators", () => {

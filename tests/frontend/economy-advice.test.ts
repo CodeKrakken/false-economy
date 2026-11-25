@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { getAdviserAdvice, getEconomicWarnings } from "../../frontend/shared.functions.js";
+import { getAdviserAdvice, getEconomicWarnings } from "../../frontend/src/shared.functions.js";
 import { createInitialEconomy } from "../../shared.functions.js";
 
 describe("economy advice", () => {

@@ -5,11 +5,11 @@ import {
   formatPercent,
   formatPopulation,
   formatWage,
-} from "../../frontend/shared.functions.js";
+} from "../../frontend/src/shared.functions.js";
 
 import {
   INDICATORS
-} from "../../frontend/shared.data.js";
+} from "../../frontend/src/shared.data.js";
 
 describe("indicator formatting and metadata", () => {
   it("formats every indicator value and safely handles non-finite values", () => {

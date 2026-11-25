@@ -1,4 +1,4 @@
-import { Economy, IndicatorSnapshot } from "../shared.types";
+import { Economy, IndicatorSnapshot } from "../../shared.types";
 
 export type Policies = Pick<
   Economy,
